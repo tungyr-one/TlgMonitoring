@@ -1,0 +1,15 @@
+archive/
+prompt.docx
+
+.dotnet/
+.nuget/
+.templateengine/
+
+bin/
+obj/
+**/bin/
+**/obj/
+
+data/
+*.user
+*.suo
